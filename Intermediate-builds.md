@@ -1,1 +1,0 @@
-[0.6.1 jpm](http://sendfile.su/1102317)
